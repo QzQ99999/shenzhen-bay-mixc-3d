@@ -1,0 +1,69 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #dedede;
+  color-scheme: light;
+  overscroll-behavior: none;
+}
+
+main {
+  position: relative;
+  height: 100%;
+  height: 100dvh;
+}
+
+#map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #dedede;
+  outline: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: grab;
+}
+
+#map.is-dragging {
+  cursor: grabbing;
+}
+
+#map-labels,
+#floor-labels,
+#inner-labels {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+#floor-labels {
+  font: 400 13px/1.2 Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.floor-label-name {
+  fill: #424943;
+  stroke: none;
+  font-weight: 400;
+}
+
+.floor-label-leader {
+  fill: none;
+  stroke: #787c78;
+  stroke-width: .85;
+}
+
+#viewer-error {
+  position: absolute;
+  inset: 50% 1.5rem auto;
+  transform: translateY(-50%);
+  margin: 0;
+  color: #444;
+  font: 1rem/1.6 system-ui, sans-serif;
+  text-align: center;
+}

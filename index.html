@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dedede">
+  <title>深圳湾万象城 · 3D 交互模型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=white-branch-20261208">
+</head>
+<body>
+  <main>
+    <canvas id="map" tabindex="0" role="application" aria-label="深圳湾万象城，整栋建筑" aria-describedby="model-instructions"></canvas>
+    <div id="map-labels" aria-hidden="true">
+      <svg id="floor-labels"></svg>
+      <canvas id="inner-labels"></canvas>
+    </div>
+    <p id="model-instructions" hidden>鼠标左键单击画布展开整栋建筑，再单击楼板或侧边的层号查看该层。放大可阅读密集区域的标注。右键单击返回上一步。滚轮向上放大、向下缩小。按住左键拖动可旋转模型，按住右键拖动可平移画面。触屏可轻点展开和选层，在单层中轻点返回分层，在分层中轻点空白返回整栋。单指拖动可旋转，双指捏合可缩放。使用键盘时，按回车展开，在分层中用上下方向键选层、回车进入。左右方向键旋转，加减键缩放，Esc 逐级返回。</p>
+    <p id="viewer-error" role="alert" hidden></p>
+  </main>
+  <script src="data.js?v=orbit-20261207"></script>
+  <script src="assembly.js?v=park-callouts-20261208"></script>
+  <script src="envelope-data.js?v=white-branch-20261208"></script>
+  <script src="surface.js?v=orbit-20261207"></script>
+  <script src="envelope.js?v=orbit-20261207"></script>
+  <script src="facilities.js?v=orbit-20261207"></script>
+  <script src="vendor/earcut.min.js"></script>
+  <script src="interior.js?v=orbit-20261207"></script>
+  <script src="slab-edge.js?v=studio-arc-20261207"></script>
+  <script src="motion-geometry.js?v=rounded-floors-20261207"></script>
+  <script src="picking.js?v=deconstruct-light-20261207"></script>
+  <script src="studio.js?v=steady-orbit-20px-20261208"></script>
+  <script src="floor-labels.js?v=floor-labels-20261207"></script>
+  <script src="inner-labels.js?v=matched-white-20261208"></script>
+  <script src="renderer.js?v=1.0.0"></script>
+  <script src="viewer.js?v=floor-labels-20261207"></script>
+</body>
+</html>
